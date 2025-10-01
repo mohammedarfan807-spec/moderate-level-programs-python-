@@ -1,0 +1,38 @@
+# 45. Write a program to find the second largest number in a list.
+# numbers = [2,6,8,8,5,9,55,21,66,36]
+# unique_numbers = list(set(numbers))
+# unique_numbers.sort()
+# if len(unique_numbers) < 2:
+#     print("There is no second largest number:")
+# else:
+#     print("Second largest number is:",unique_numbers[-1])
+# 46. Write a program to count vowels in a string.
+# text = input("Enter a string: ")
+# vowels = "aeiouAEIOU"
+# count = 0
+# for char in text:
+#     if char in vowels:
+#         count += 1
+# print("Number of vowels:",count)
+# 47.Write a program to find the common elements between two lists.
+# list1 = [1,2,3,4,5,6]
+# list2 = [3,4,5,6,7,8]
+# common = list(set(list1) & set(list2))
+# print("Common elements:",common)
+# 48.Write a program to remove duplicates from a list.
+# lists = [1,2,3,4,4,1,1,2,3,5]
+# unique_list = list(set(lists))
+# print("list without duplicates",unique_list)
+# 49. Write a program to check if a string is a palindrome.
+# text = input("Enter a string: ")
+# if text == text[::-1]:
+#     print("The string is a palindrome")
+# else:
+#     print("The string is not a palindrome")
+# 50. Write a program to print the Fibonacci series up to n terms.
+# n = int(input("Enter the number of terms: "))
+# a,b = 0,1
+# print("Fibonacci series:",end="")
+# for i in range(n):
+#     print(a, end=" ")
+#     a,b = b, a + b
